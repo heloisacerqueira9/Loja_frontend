@@ -1,0 +1,11 @@
+@if (produto(); as item) {
+  <div>
+    <h2>{{ item.nome }}</h2>
+    <img [src]="item.foto" [alt]="item.nome" width="200" />
+    <p><strong>Marca:</strong> {{ item.marca }}</p>
+    <p><strong>Descrição:</strong> {{ item.descricao }}</p>
+    <p><strong>Preço:</strong> R$ {{ item.preco }}</p>
+    <p><strong>Estoque:</strong> {{ item.quantidade }} unidades</p>
+    <a routerLink="/">Voltar para a lista</a>
+  </div>
+}
